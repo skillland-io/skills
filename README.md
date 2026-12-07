@@ -27,10 +27,10 @@ As a Claude Code plugin, all three skills at once:
 
 ```text
 /plugin marketplace add skillland-io/skills
-/plugin install skill-check@skillland
+/plugin install skillwright@skillland
 ```
 
-On Claude Code 2.1.275 or later one line does both: `/plugin install skill-check --marketplace skillland-io/skills`. In a plugin the skills take the plugin name as a prefix, so `skillland-fix` runs as `/skill-check:skillland-fix`.
+On Claude Code 2.1.275 or later one line does both: `/plugin install skillwright --marketplace skillland-io/skills`. In a plugin the skills take the plugin name as a prefix, so `skillland-fix` runs as `/skillwright:skillland-fix`.
 
 With the [skills CLI](https://github.com/vercel-labs/skills), for Claude Code, Codex or Cursor:
 
@@ -49,7 +49,7 @@ Or copy a folder from `skills/` to where your agent looks for skills:
 ## Use
 
 - "Check my pdf-forms skill" loads `skillland-validate`.
-- `/skillland-fix` in Claude Code (`/skill-check:skillland-fix` from the plugin) and Cursor, or `$skillland-fix` in Codex, fixes what it found.
+- `/skillland-fix` in Claude Code (`/skillwright:skillland-fix` from the plugin) and Cursor, or `$skillland-fix` in Codex, fixes what it found.
 - "Build a skill with Skillland that writes release notes" loads `skillland-build`.
 
 A grade measures structure against the official guidance. It doesn't tell you whether a skill does its job well, so try it on a real task too.
