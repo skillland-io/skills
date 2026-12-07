@@ -7,11 +7,14 @@
   },
   "plugins": [
     {
-      "name": "skillland",
+      "name": "skill-check",
       "source": "./",
       "description": "Build, check and fix agent skills (SKILL.md) with the open Skillland validator.",
       "category": "development",
       "tags": ["skills", "validator"]
     }
-  ]
+  ],
+  "renames": {
+    "skillland": "skill-check"
+  }
 }
