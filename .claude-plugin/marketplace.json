@@ -7,7 +7,7 @@
   },
   "plugins": [
     {
-      "name": "skill-check",
+      "name": "skillwright",
       "source": "./",
       "description": "Build, check and fix agent skills (SKILL.md) with the open Skillland validator.",
       "category": "development",
@@ -15,6 +15,7 @@
     }
   ],
   "renames": {
-    "skillland": "skill-check"
+    "skillland": "skillwright",
+    "skill-check": "skillwright"
   }
 }
