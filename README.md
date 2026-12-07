@@ -19,7 +19,7 @@ Three agent skills for Claude Code, Codex and Cursor that build, check and fix o
 
 The badges show each skill's score on skillland.io.
 
-The skills hold no copy of the rules. Each one runs `npx -y -p @skillland/validator@0.9.0 skillland check` at a pinned version, so a new rule reaches them with the next release of these skills. They need Node 20 or later. The skills pre-approve no tools, so your agent asks before it runs that command.
+The skills hold no copy of the rules. Each one runs `npx -y -p @skillland/validator@0.10.1 skillland check` at a pinned version, so a new rule reaches them with the next release of these skills. They need Node 20 or later. The skills pre-approve no tools, so your agent asks before it runs that command.
 
 ## Install
 

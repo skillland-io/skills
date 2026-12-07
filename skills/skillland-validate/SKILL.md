@@ -10,11 +10,11 @@ Runs the open Skillland validator on one or more skills and reports what it find
 
 ## Steps
 
-1. Find the skill folder, the folder that holds `SKILL.md`. If the user gave no path, look in `.claude/skills/`, `.agents/skills/` and `.cursor/skills/`. If more than one skill is there and the user meant one, ask which. A parent folder checks every skill below it.
+1. Find the skill folder, the folder that holds `SKILL.md`. If the user gave no path, look in `.claude/skills/`, `.agents/skills/` and `.cursor/skills/`. If more than one skill is there and the user meant one, ask which. A parent folder checks every skill below it. When the user asks to check all their installed skills, use `--installed` in place of `<path>`: it checks the personal and project skill folders of Claude Code, Codex and Cursor and flags skills that share a name.
 2. Run the validator. It needs Node 20 or later:
 
    ```bash
-   npx -y -p @skillland/validator@0.9.0 skillland check <path> --json
+   npx -y -p @skillland/validator@0.10.1 skillland check <path> --json
    ```
 
    Exit code 1 only means a skill has an error; the JSON is still printed. Exit code 2 means a bad path or option. If `npx` itself fails, show its error and stop. Never estimate a score by reading the file yourself.
