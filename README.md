@@ -8,7 +8,7 @@ Website: **[skillland.io/tools/skills](https://skillland.io/tools/skills)**. Ins
 
 ![skillland-fix takes a skill from 82 (B) to 100 (A) in Claude Code](.github/preview.png)
 
-Three agent skills for Claude Code, Codex and Cursor that build, check and fix other skills with the [Skillland validator](https://github.com/skillland-io/skill-validator). Each validator rule quotes the official guidance it relies on: the [Agent Skills specification](https://agentskills.io/specification) and the skills docs from Anthropic, OpenAI and Cursor.
+Three agent skills for Claude Code, Codex and Grok Build (formerly Cursor) that build, check and fix other skills with the [Skillland validator](https://github.com/skillland-io/skill-validator). Each validator rule quotes the official guidance it relies on: the [Agent Skills specification](https://agentskills.io/specification) and the skills docs from Anthropic, OpenAI and Grok Build.
 
 - **[`skillland-validate`](skills/skillland-validate/SKILL.md)** [![Skillland score for skillland-validate](https://skillland.io/badge/skillland-io/skills/skillland-validate)](https://skillland.io/skills/skillland-io/skills/skillland-validate)<br>
   Runs the validator on a skill and reports the score, the grade and each finding with its rule page. Changes no files. Starts on its own when you ask to check or review a skill.
@@ -32,7 +32,7 @@ As a Claude Code plugin, all three skills at once:
 
 On Claude Code 2.1.275 or later one line does both: `/plugin install skillwright --marketplace skillland-io/skills`. In a plugin the skills take the plugin name as a prefix, so `skillland-fix` runs as `/skillwright:skillland-fix`.
 
-With the [skills CLI](https://github.com/vercel-labs/skills), for Claude Code, Codex or Cursor:
+With the [skills CLI](https://github.com/vercel-labs/skills), for Claude Code, Codex or Grok Build:
 
 ```bash
 npx skills add skillland-io/skills
@@ -44,12 +44,12 @@ Or copy a folder from `skills/` to where your agent looks for skills:
 | --- | --- | --- |
 | Claude Code | `.claude/skills/` | `~/.claude/skills/` |
 | Codex | `.agents/skills/` | `~/.agents/skills/` |
-| Cursor | `.cursor/skills/` or `.agents/skills/` | `~/.cursor/skills/` |
+| Grok Build | `.cursor/skills/` or `.agents/skills/` | `~/.agents/skills/` |
 
 ## Use
 
 - "Check my pdf-forms skill" loads `skillland-validate`.
-- `/skillland-fix` in Claude Code (`/skillwright:skillland-fix` from the plugin) and Cursor, or `$skillland-fix` in Codex, fixes what it found.
+- `/skillland-fix` in Claude Code (`/skillwright:skillland-fix` from the plugin) and Grok Build, or `$skillland-fix` in Codex, fixes what it found.
 - "Build a skill with Skillland that writes release notes" loads `skillland-build`.
 
 A grade measures structure against the official guidance. It doesn't tell you whether a skill does its job well, so try it on a real task too.

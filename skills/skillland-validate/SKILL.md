@@ -10,7 +10,7 @@ Runs the open Skillland validator on one or more skills and reports what it find
 
 ## Steps
 
-1. Find the skill folder, the folder that holds `SKILL.md`. If the user gave no path, look in `.claude/skills/`, `.agents/skills/` and `.cursor/skills/`. If more than one skill is there and the user meant one, ask which. A parent folder checks every skill below it. When the user asks to check all their installed skills, use `--installed` in place of `<path>`: it checks the personal and project skill folders of Claude Code, Codex and Cursor and flags skills that share a name.
+1. Find the skill folder, the folder that holds `SKILL.md`. If the user gave no path, look in `.claude/skills/`, `.agents/skills/`, `.cursor/skills/` and `.grok/skills/`. If more than one skill is there and the user meant one, ask which. A parent folder checks every skill below it. When the user asks to check all their installed skills, use `--installed` in place of `<path>`: it checks the personal and project skill folders of Claude Code, Codex and Grok Build and flags skills that share a name.
 2. Run the validator. It needs Node 20 or later:
 
    ```bash
@@ -47,5 +47,5 @@ Run skillland-fix to fix these.
 
 ## Notes
 
-- The score measures structure against official guidance: the Agent Skills specification and the skills docs from Anthropic, OpenAI and Cursor. It does not show whether the skill does its job well, so don't say it does.
+- The score measures structure against official guidance: the Agent Skills specification and the skills docs from Anthropic, OpenAI and Grok Build. It does not show whether the skill does its job well, so don't say it does.
 - The validator version is pinned, so results stay the same until the skill is updated. Every rule, its source quote and the scoring formula are at https://skillland.io/validate/rules.
