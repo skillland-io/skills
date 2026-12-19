@@ -7,14 +7,14 @@ disable-model-invocation: true
 
 # Skillland fix
 
-Edits a skill until the Skillland validator grades it A. This skill changes files, so it runs only when the user invokes it by name: `/skillland-fix` in Claude Code and Cursor, `$skillland-fix` in Codex.
+Edits a skill until the Skillland validator grades it A. This skill changes files, so it runs only when the user invokes it by name: `/skillland-fix` in Claude Code and Grok Build, `$skillland-fix` in Codex.
 
 ## Steps
 
 1. Run the check on the skill folder, the same command `skillland-validate` uses:
 
    ```bash
-   npx -y -p @skillland/validator@0.11.2 skillland check <path> --json
+   npx -y -p @skillland/validator@0.12.0 skillland check <path> --json
    ```
 
    If a report for the same files is already in the conversation, reuse it. Note the starting score and grade.

@@ -22,5 +22,5 @@ The same fields as the form at https://skillland.io/validate/builder, in its ord
 
 ## Where it goes
 
-13. **Agent.** Claude Code, Codex, Cursor, or more than one.
+13. **Agent.** Claude Code, Codex, Grok Build, or more than one.
 14. **Scope.** This project only, or every project on this machine.

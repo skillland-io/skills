@@ -1,6 +1,6 @@
 ---
 name: skillland-build
-description: Builds a new agent skill for Claude Code, Codex or Cursor by asking the questions of the Skillland skill builder, writing the SKILL.md folder where the agent loads it and checking it with the Skillland validator. Use when the user asks to build a skill with Skillland or names skillland-build.
+description: Builds a new agent skill for Claude Code, Codex or Grok Build by asking the questions of the Skillland skill builder, writing the SKILL.md folder where the agent loads it and checking it with the Skillland validator. Use when the user asks to build a skill with Skillland or names skillland-build.
 license: MIT
 ---
 
@@ -17,19 +17,19 @@ Turns a few answers into a skill folder that scores A on the Skillland validator
    | --- | --- | --- |
    | Claude Code | `.claude/skills/<name>/` | `~/.claude/skills/<name>/` |
    | Codex | `.agents/skills/<name>/` | `~/.agents/skills/<name>/` |
-   | Cursor | `.cursor/skills/<name>/` | `~/.cursor/skills/<name>/` |
+   | Grok Build (formerly Cursor) | `.cursor/skills/<name>/` | `~/.agents/skills/<name>/` |
 
-   For a project used with more than one agent, `.agents/skills/` is read by both Codex and Cursor, and Cursor also reads `.claude/skills/`. If the folder already exists, ask before writing over it.
+   For a project used with more than one agent, `.agents/skills/` is read by both Codex and Grok Build, and Grok Build also reads `.claude/skills/`. If the folder already exists, ask before writing over it.
 3. Write `SKILL.md` in the layout of [references/skill-template.md](references/skill-template.md). Build the description as "<what it does>. Use when <when>." and leave out any optional field the user skipped.
 4. When the skill runs only by name and Codex is one of its agents, also write `agents/openai.yaml` with `policy: allow_implicit_invocation: false`. Write any scripts to `scripts/` and reference files to `references/`, and list each one under `## Files`.
 5. Check the folder:
 
    ```bash
-   npx -y -p @skillland/validator@0.11.2 skillland check <folder> --json
+   npx -y -p @skillland/validator@0.12.0 skillland check <folder> --json
    ```
 
    Fix each finding by its `fix` line and check again until the grade is A, at most three rounds. If a fix needs a fact the user hasn't given, ask for it instead of making it up.
-6. Report the folder path, the score and grade, and how to call the skill: `/<name>` in Claude Code and Cursor, `$<name>` in Codex.
+6. Report the folder path, the score and grade, and how to call the skill: `/<name>` in Claude Code and Grok Build, `$<name>` in Codex.
 
 ## Example
 
